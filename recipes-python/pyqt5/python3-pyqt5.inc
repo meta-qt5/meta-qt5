@@ -12,7 +12,7 @@ PYPI_PACKAGE = "PyQt5"
 S = "${UNPACKDIR}/PyQt5-${PV}"
 
 python() {
-    if 'meta-python' not in d.getVar('BBFILE_COLLECTIONS').split():
+    if not d.getVar('LAYERDIR_meta-oe-python'):
         raise bb.parse.SkipRecipe('Requires meta-python to be present to provide python3-toml-native.')
 }
 
