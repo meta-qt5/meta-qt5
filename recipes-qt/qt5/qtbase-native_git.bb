@@ -56,7 +56,7 @@ SRC_URI += " \
     file://0025-Bootstrap-without-linkat-feature.patch \
 "
 
-CLEANBROKEN = "1"
+CLEANBROKEN = True
 
 XPLATFORM:toolchain-clang = "linux-oe-clang"
 XPLATFORM ?= "linux-oe-g++"
