@@ -10,7 +10,7 @@ PV = "1.0.4+gitr${SRCPV}"
 DEPENDS = "qtbase qtsensors"
 
 # Depends on gles2 enabled and that's not default configuration
-EXCLUDE_FROM_WORLD = "1"
+EXCLUDE_FROM_WORLD = True
 
 SRC_URI = "git://github.com/smk-embedded/qt5-opengles2-test.git;branch=master;protocol=https"
 SRCREV = "293ae5cfedf48c97178057932d06db409117e4ad"
